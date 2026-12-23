@@ -4,3 +4,12 @@ git write-tree
 git commit-tree -m "msg" HASH
 git update-ref refs/heads/NAME COMMIT_HASH
 git reset HEAD
+
+This creates a new timeline and goes back to HEAD:
+
+    HEAD     NAME
+      ○       ○
+      │       │    
+      ● "…"   ● "msg" 
+      ⁝
+      ●
