@@ -1,0 +1,6 @@
+git rm --cached -r .
+(stage what you want)
+git write-tree
+git commit-tree -m "msg" HASH
+git update-ref refs/heads/NAME COMMIT_HASH
+git reset HEAD
